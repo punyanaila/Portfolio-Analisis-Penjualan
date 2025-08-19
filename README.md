@@ -40,3 +40,6 @@ Berdasarkan temuan di atas, berikut adalah beberapa rekomendasi yang dapat diper
 Fokus Pemasaran: Mengalokasikan budget pemasaran lebih besar pada produk-produk di kategori Technology yang memiliki margin keuntungan tinggi.
 Manajemen Stok: Meningkatkan persediaan untuk produk-produk terlaris menjelang Kuartal 4 untuk mengantisipasi kenaikan permintaan.
 Evaluasi Strategi Diskon: Melakukan evaluasi ulang terhadap kebijakan diskon, terutama pada produk dengan margin tipis, untuk menghindari kerugian.
+
+
+LINK DASHBOARD : https://lookerstudio.google.com/reporting/84fdb246-95d2-4721-a11a-e1eaa2fc8df6
